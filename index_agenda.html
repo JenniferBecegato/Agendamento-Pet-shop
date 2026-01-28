@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento Pet Shop</title>
+    <link rel="stylesheet" href="style_agenda.css">
+    <link rel="stylesheet" href="style_modal.css">
+    <script src="agenda.js"></script>
+</head>
+<body>
+    
+
+    <div class="container">
+
+    <header class="top">
+        <div class="logo">🐾 <strong>MUNDO PET</strong></div>
+
+        <div class="date">
+            <input type="date" value="2024-10-10">
+        </div>
+    </header>
+
+    <h1>Sua agenda</h1>
+    <p class="subtitle">
+        Aqui você pode ver todos os clientes e serviços agendados para hoje.
+    </p>
+
+    
+    <section class="period">
+        <div class="period-header">
+            <span>🌤️ Manhã</span>
+            <span class="time">09h - 12h</span>
+        </div>
+
+        <div class="item">
+            <span class="hour">09:00</span>
+            <span class="name">Thor <small>/ Fernanda Costa</small></span>
+            <span class="service">Vacinação</span>
+            <a href="#" class="remove">Remover agendamento</a>
+        </div>
+    </section>
+
+    
+    <section class="period">
+        <div class="period-header">
+            <span>🌞 Tarde</span>
+            <span class="time">13h - 18h</span>
+        </div>
+
+        <div class="item">
+            <span class="hour">13:00</span>
+            <span class="name">Mel <small>/ João Souza</small></span>
+            <span class="service">Corte de Unhas</span>
+            <a href="#" class="remove">Remover agendamento</a>
+        </div>
+
+        <div class="item">
+            <span class="hour">14:00</span>
+            <span class="name">Bella <small>/ Pedro Martins</small></span>
+            <span class="service">Aplicação de Anti-pulgas</span>
+            <a href="#" class="remove">Remover agendamento</a>
+        </div>
+
+        <div class="item">
+            <span class="hour">15:00</span>
+            <span class="name">Simba <small>/ Juliana Rocha</small></span>
+            <span class="service">Tosa Higiênica</span>
+            <a href="#" class="remove">Remover agendamento</a>
+        </div>
+    </section>
+
+   
+    <section class="period">
+        <div class="period-header">
+            <span>🌙 Noite</span>
+            <span class="time">19h - 21h</span>
+        </div>
+
+        <div class="item">
+            <span class="hour">20:00</span>
+            <span class="name">Max <small>/ Camila Santos</small></span>
+            <span class="service">Limpeza de Dentes</span>
+            <a href="#" class="remove">Remover agendamento</a>
+        </div>
+    </section>
+
+    <button class="btn-new" id="btn-abrir">NOVO AGENDAMENTO</button>
+
+    <div id="modal-form"  class="modal">
+        <div class="modal-content">
+       <h2>Agende um novo atendimento</h2>
+       <p class="subtitle">
+        Preencha os dados do cliente para realizar o agendamento
+       </p>
+       <div class="informacao">
+        <label for="tutor-name">Nome do Tutor</label>
+        <input type="text" id="input" name="tutor-name" required>
+
+        <label for="pet-name">Nome do Pet</label>
+        <input type="text" id="input" name="pet-name" required>
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="input" name="telefone" required>
+
+        <label for="servico-name">Descrição do Serviço</label>
+        <input type="text" id="servico" name="servico-name" required>
+
+        <span class="date-time">
+            <div class="campo">
+                <label for="data">Data</label>
+                    <div class="data">
+                     <input type="date" value="2024-10-10">
+                    </div>
+            </div>
+            <div class="campo">
+                 <label for="hora">Hora</label>
+                    <div class="hora">
+                        <input type="time" id="hora" name="hora" required>
+                    </div>
+
+            </div>
+           
+
+        </span>
+       
+        <div class="botoes">
+       <button type="button" class="btn-cancel" id="btn-cancel">Cancelar</button>
+       <button type="button" class="btn-submit" id="btn-new">Agendar</button>
+       </div>
+        
+        </div>
+        </div>
+    </div>
+
+    </div>
+    
+</body>
+</html>
